@@ -97,3 +97,10 @@ button[type="submit"] {
     border: none;
     padding: 8px;
 }
+/* Mejora visual del footer */
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
