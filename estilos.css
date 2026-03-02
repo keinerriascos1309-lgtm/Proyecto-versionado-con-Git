@@ -96,6 +96,7 @@ button[type="submit"] {
     color: white;
     border: none;
     padding: 8px;
+    transition: 0.3s ease;
 }
 /* Mejora visual del footer */
 footer {
