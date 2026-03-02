@@ -1,0 +1,99 @@
+/* ===============================
+   HORA 1 – SELECTORES BÁSICOS
+   =============================== */
+
+/* Selector de tipo (elemento) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Selector por ID */
+#titulo-principal {
+    color: darkred;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Selector por clase */
+.seccion {
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Otra clase */
+.menu {
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Clase adicional */
+.formulario {
+    border: 2px solid gray;
+}
+
+
+/* ===============================
+   HORA 2 – SELECTORES COMBINADORES
+   =============================== */
+
+/* Selector descendente */
+.seccion p {
+    color: #333;
+}
+
+/* Selector hijo directo */
+nav > a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Selector adyacente */
+h2 + p {
+    font-style: italic;
+}
+
+/* Selector general */
+ul ~ ol {
+    background-color: #eee;
+    padding: 10px;
+}
+
+
+/* ===============================
+   HORA 3 – SELECTORES AVANZADOS
+   =============================== */
+
+/* Pseudo-clase hover */
+nav a:hover {
+    color: yellow;
+}
+
+/* first-child */
+.lista-peliculas li:first-child {
+    color: blue;
+}
+
+/* last-child */
+.lista-peliculas li:last-child {
+    color: red;
+}
+
+/* Selector de atributo */
+input[type="text"] {
+    border: 2px solid blue;
+    padding: 5px;
+}
+
+/* Otro selector de atributo */
+button[type="submit"] {
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 8px;
+}

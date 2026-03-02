@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web Avengers</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1 id="titulo-principal">Avengers</h1>
+
+    <figure>
+        <img src="https://imagenes.hobbyconsolas.com/files/image_640_360/uploads/imagenes/2023/04/25/69027976bcb9f.jpeg" 
+             alt="Imagen de los Avengers" width="600">
+    </figure>
+
+    <nav class="menu">
+        <a href="#historia">Historia</a>
+        <a href="#peliculas">Peliculas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="historia" class="seccion">
+    <h2>Historia</h2>
+    <p>
+        Los <strong>Avengers</strong> (Los Vengadores) son un equipo de superhéroes de Marvel,
+        creado por Stan Lee y Jack Kirby en 1963, conocidos como "los héroes más poderosos de la Tierra".
+        Unidos por Nick Fury para proteger al mundo de amenazas globales,
+        el equipo original incluyó a Iron Man, Capitán América, Thor, Hulk,
+        Viuda Negra y Ojo de Halcón.
+    </p>
+</section>
+
+<section id="peliculas" class="seccion">
+    <h2>Películas</h2>
+
+    <ul class="lista-peliculas">
+        <li>The Avengers</li>
+        <li>Age of Ultron</li>
+        <li>Infinity War</li>
+        <li>Endgame</li>
+    </ul>
+
+    <ol>
+        <li>Primera batalla</li>
+        <li>Guerra infinita</li>
+        <li>Final épico</li>
+    </ol>
+</section>
+
+<section id="contacto" class="seccion formulario">
+    <h2>Formulario de Contacto</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Envíanos tu opinión</legend>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+            <br><br>
+
+            <button type="submit">Enviar</button>
+        </fieldset>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Página Avengers</p>
+</footer>
+
+</body>
+</html>
